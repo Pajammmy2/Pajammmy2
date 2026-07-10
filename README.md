@@ -16,6 +16,11 @@ Interested in AI/ML, games, and product-focused engineering — with a side inte
   Small Java game exploring game loops, collision logic, and state management.  
   - Good example of my early Java work and how I think about structure in a tiny codebase.
 
+- 📈 **[CS2 Skins Quant Pricing Model](https://github.com/Pajammmy2/CS2_Quant)**  
+  Interpretable hedonic pricing model for CS2 skin listings, benchmarked against CSFloat's proprietary price predictor.  
+  - Python data pipeline (pandas, requests) across the Steam, CSFloat, and Skinport APIs.
+  - Decomposes price drivers (float, pattern seed, StatTrak, stickers) via regression.
+
 More projects are in progress — I’m actively building out my GitHub with coursework, side projects, and experiments.
 
 ---
