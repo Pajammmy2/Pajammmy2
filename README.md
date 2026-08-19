@@ -1,6 +1,7 @@
 # Hey, I'm Sam 👋
 
 **Math & CS @ McGill University**
+
 Check out what im building! Side interests in games, fashion, and design.
 
 ---
