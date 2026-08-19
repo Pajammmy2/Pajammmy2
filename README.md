@@ -1,7 +1,7 @@
 # Hey, I'm Sam 👋
 
 **Math & CS @ McGill University**
-Interested in systems, quantitative modelling, and anything where the interesting part is figuring out where the real bottleneck is. Side interests in games, fashion, and design.
+Check out what im building! Side interests in games, fashion, and design.
 
 ---
 
@@ -36,7 +36,7 @@ Interested in systems, quantitative modelling, and anything where the interestin
 - **Concepts:** concurrency, computer architecture and caching, data structures and algorithms, regression and probability, HTTP semantics
 - **Tools:** Git/GitHub, Linux/bash, PostgreSQL, pandas + scikit-learn, Godot, Claude Code, VS Code
 
-Currently looking for a Summer 2027 internship in software, systems, or quantitative work.
+Currently looking for a Summer 2027 internship.
 
 ---
 
