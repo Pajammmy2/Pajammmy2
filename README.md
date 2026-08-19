@@ -44,4 +44,3 @@ Currently looking for a Summer 2027 internship.
 ### Elsewhere
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/sam-knowlton-8b0b01382/)
-- 🌐 [Had To Be There live demo](https://had-to-be-there-18cd7.web.app/)
