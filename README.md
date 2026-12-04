@@ -2,7 +2,7 @@
 
 **Math & CS @ McGill University**
 
-Check out what im building! Side interests in games, fashion, and design.
+Check out what I'm building! Side interests in games, fashion, and design.
 
 ---
 
